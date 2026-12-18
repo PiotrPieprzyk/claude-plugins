@@ -17,6 +17,11 @@
       "name": "design",
       "source": "./design",
       "description": "Design handoff packages (/design:handoff): HANDOFF.md tokens, DESCRIPTION.md and .dc.html mockups per width, ready for Claude Code."
+    },
+    {
+      "name": "aws",
+      "source": "./aws",
+      "description": "AWS Identity Center login (/aws:login) and logout (/aws:logout) per CLI profile, each Identity Center user in its own browser profile, so switching users needs no portal sign-out."
     }
   ]
 }

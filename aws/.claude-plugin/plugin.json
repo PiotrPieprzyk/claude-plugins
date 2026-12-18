@@ -1,0 +1,6 @@
+{
+  "name": "aws",
+  "version": "0.1.0",
+  "author": { "name": "Piotr Pieprzyk" },
+  "description": "AWS Identity Center login (/aws:login) and logout (/aws:logout) per CLI profile, each Identity Center user in its own browser profile, so switching users needs no portal sign-out."
+}
