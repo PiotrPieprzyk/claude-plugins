@@ -1,6 +1,8 @@
 {
   "name": "piotr-plugins",
-  "owner": { "name": "Piotr Pieprzyk" },
+  "owner": {
+    "name": "Piotr Pieprzyk"
+  },
   "description": "Personal Claude Code plugins and skills of Piotr Pieprzyk.",
   "plugins": [
     {
@@ -22,6 +24,11 @@
       "name": "aws",
       "source": "./aws",
       "description": "AWS Identity Center login (/aws:login) and logout (/aws:logout) per CLI profile, each Identity Center user in its own browser profile, so switching users needs no portal sign-out."
+    },
+    {
+      "name": "win",
+      "source": "./win",
+      "description": "Windows machine setup: /win:gitbash installs Git for Windows when missing and runs Git Bash inside Windows Terminal as the default profile, with Ctrl+C / Ctrl+V copy and paste."
     }
   ]
 }

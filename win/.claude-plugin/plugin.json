@@ -1,0 +1,6 @@
+{
+  "name": "win",
+  "version": "0.1.0",
+  "author": { "name": "Piotr Pieprzyk" },
+  "description": "Windows machine setup: /win:gitbash installs Git for Windows when missing and runs Git Bash inside Windows Terminal as the default profile, with Ctrl+C / Ctrl+V copy and paste."
+}
